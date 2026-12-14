@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 184" fill="none">
+<defs>
+<linearGradient id="ice" x2="1" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#c1d9ea"/></linearGradient>
+<linearGradient id="front" x1="0" x2=".2" y2="1"><stop stop-color="#fff"/><stop offset=".64" stop-color="#f4f9fc"/><stop offset="1" stop-color="#d0e1eb"/></linearGradient>
+<linearGradient id="shade" x1="0" x2=".25" y2="1"><stop stop-color="#b5d0df"/><stop offset="1" stop-color="#789db8"/></linearGradient>
+<linearGradient id="blue" x2=".85" y2="1"><stop stop-color="#57d6ff"/><stop offset="1" stop-color="#0081d1"/></linearGradient>
+<pattern id="dots" patternUnits="userSpaceOnUse" width="12" height="12"><circle cx="2" cy="2" r=".8" fill="#a2cbdf"/></pattern>
+<filter id="soft" x="-50%" y="-100%" width="200%" height="300%"><feGaussianBlur stdDeviation="5"/></filter>
+</defs>
+<rect width="360" height="184" fill="#eaf5fb"/><rect width="360" height="184" fill="url(#dots)" opacity=".64"/>
+<ellipse cx="179" cy="151" rx="100" ry="7" fill="#427496" opacity=".19" filter="url(#soft)"/>
+<g stroke-linejoin="round" stroke-linecap="round"><g stroke="#119ccf" stroke-width="1.4"><path d="M46 24h265M46 19v11m265-11v11M46 36v92m-4 0h9M41 36h10"/>
+<path d="M56 25l6-3v6Zm245 0-6-3v6Z" fill="#119ccf"/></g><g transform="translate(68 32)">
+<path d="M4 14q0-6 7-8l18-5h184q10 0 10 10v50q0 7-5 11l-13 8L5 78Z" fill="url(#ice)" stroke="#a6c4d4"/>
+<path d="m203 11 17-8q4 6 3 14v46q0 7-9 12l-10 5Z" fill="url(#shade)"/>
+<rect x="0" y="10" width="207" height="72" rx="8" fill="url(#front)" stroke="#9fbfce"/>
+<path d="M10 66h188l-5 14H14Z" fill="#315368"/>
+<path d="m11 67 188 0 5 6H16Z" fill="#98b9cc"/><path d="M20 76h173" stroke="#7398af" stroke-width="2"/>
+<path d="M14 21h28" stroke="#9dbbce" stroke-width="3"/>
+<circle cx="191" cy="55" r="2.5" fill="#00bbe6"/>
+<path d="M176 55h7" stroke="#7894a8" stroke-width="2"/></g><g stroke="#129fdc" stroke-width="2.5"><path d="M111 123q-5 16-18 18m44-18q-3 18-13 24m37-24-3 23m28-23 3 23m22-23q3 18 13 24m14-24q5 16 18 18"/></g></g></svg>
